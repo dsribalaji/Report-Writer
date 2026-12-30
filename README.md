@@ -1,4 +1,6 @@
 # Automated Report & Diagram Generator
+[![tests](https://github.com/dsribalaji/Report-Writer/actions/workflows/test.yml/badge.svg)](https://github.com/dsribalaji/Report-Writer/actions/workflows/test.yml)
+
 
 This Streamlit application takes an uploaded `.docx` template and a research topic, fetches information from the web (using DuckDuckGo), and leverages the Groq API to generate a fully formatted report. It generates architecture diagrams (via Matplotlib and Graphviz) on the fly, applies your template's styles, and outputs downloadable `.docx` and `.pdf` files.
 
